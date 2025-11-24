@@ -35,7 +35,7 @@ This project uses the **Resume Dot** backend. You can find the repository here:
 1.  Clone the repository:
 
     ```bash
-    git clone <your-repo-url>
+    git clone https://github.com/yassinechmarekh/axios-setup.git
     cd client
     ```
 
